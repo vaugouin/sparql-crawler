@@ -50,8 +50,8 @@ Whenever you read or edit `doc/sql/*.sql`, audit for tables with an `ID_WIKIDATA
 
 ---
 
-**Last Updated**: 2026-12-22
-**Current Version**: 1.0.26
+**Last Updated**: 2026-12-23
+**Current Version**: 1.0.27
 
 ## Backlog (Nestor second-brain)
 
